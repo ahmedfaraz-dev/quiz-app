@@ -22,7 +22,7 @@ button {
   width: 100%;
   border: none;
   border-radius: 5px;
-  background: #007bff;
+  background: #f39c12;
   color: white;
   cursor: pointer;
 }
@@ -32,11 +32,11 @@ button {
   width: 100%;
   margin: 8px 0;
   padding: 10px;
-  background:yellow ;
+  background: #3498db;
   border: none;
   border-radius: 5px;
   cursor: pointer;
 }
 
-.correct { background: #90ee90; }  /* green */
-.wrong { background: #f08080; }   /* red */
+.correct { background: rgb(47, 255, 47); }  
+.wrong { background: #f08080; }   
